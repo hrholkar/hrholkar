@@ -103,15 +103,18 @@ An end-to-end digital monitoring platform designed for law enforcement and compl
 - 📊 Real-time monitoring and administrative dashboards
 - 🏛️ Designed around law-enforcement compliance requirements
 
-<p align="center">
-  <img src="Maharashtra_Police_Seal.webp" width="90" alt="Maharashtra Police">
-</p>
-
-<p align="center">
+<p align="left">
   <a href="https://tadipaar.vercel.app/">
-    <img src="https://img.shields.io/badge/PROJECT%20TADIPAAR-FFFFFF?style=for-the-badge&logoColor=1E3A8A&labelColor=FFFFFF">
+    <img src="https://img.shields.io/badge/PROJECT%20TADIPAAR-FFFFFF?style=for-the-badge&labelColor=FFFFFF&color=FFFFFF&logoColor=00008F" alt="Project Tadipaar">
   </a>
 </p>
+
+
+
+
+
+
+
 
 
 ## 🐢 AI-Assisted Turtle Conservation System
