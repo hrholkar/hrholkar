@@ -105,7 +105,7 @@ An end-to-end digital monitoring platform designed for law enforcement and compl
 
 <p align="center">
   <a href="https://tadipaar.vercel.app/">
-    <img src="./assets/Maharashtra_Police_Seal.webp" width="90">
+    <img src="Maharashtra_Police_Seal.webp" width="90">
   </a>
 </p>
 
