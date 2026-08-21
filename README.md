@@ -90,7 +90,7 @@ I enjoy working on real-world problems involving:
 
 # 🏆 Featured Engineering Projects
 
-## 🛡️ Project Tadipaar
+## 🏛️ Project Tadipaar
 ### Government Sector / Compliance Technology
 
 An end-to-end digital monitoring platform designed for law enforcement and compliance workflows.
@@ -104,17 +104,15 @@ An end-to-end digital monitoring platform designed for law enforcement and compl
 - 🏛️ Designed around law-enforcement compliance requirements
 
 <p align="center">
-  <a href="https://tadipaar.vercel.app/">
-    <img src="Maharashtra_Police_Seal.webp" width="90">
-  </a>
+  <img src="Maharashtra_Police_Seal.webp" width="90" alt="Maharashtra Police">
 </p>
 
 <p align="center">
   <a href="https://tadipaar.vercel.app/">
-    <img src="https://img.shields.io/badge/🛡️%20PROJECT%20TADIPAAR-4B5563?style=for-the-badge&logoColor=white">
+    <img src="https://img.shields.io/badge/PROJECT%20TADIPAAR-FFFFFF?style=for-the-badge&logoColor=1E3A8A&labelColor=FFFFFF">
   </a>
 </p>
----
+
 
 ## 🐢 AI-Assisted Turtle Conservation System
 ### Computer Vision / Artificial Intelligence
