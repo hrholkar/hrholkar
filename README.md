@@ -1,177 +1,203 @@
-<div align="center">
 
-#  Harsh Holkar
+<h1 align="center">
+  Hey
+  <img src="./assets/coding-boy.webp" alt="Coding character" height="55" style="vertical-align: middle;" />
+  I'm Harsh Holkar
+</h1>
 
-### Turning Data into Decisions
-
-<p>
-  <strong>Welcome to my GitHub profile!</strong><br>
-  I build practical solutions with Artificial Intelligence, Machine Learning, Data Science and modern software technologies.
+<p align="center">
+  <strong>Turning Data into Decisions | Building Intelligent Solutions</strong>
 </p>
 
-<p>
-  <a href="https://github.com/hrholkar">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
-  </a>
-  <a href="mailto:hrholkar@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
-  </a>
+<p align="center">
+  <img src="./assets/coding.gif" alt="Coding animation" width="100%" />
 </p>
 
-</div>
-
----
-
-# 🚀 About Me
-
-I'm a Computer Science & Engineering student at **MIT Academy of Engineering**, focused on building practical solutions using **Artificial Intelligence, Machine Learning, Data Science and software engineering**.
-
-I enjoy working on real-world problems involving:
-
-- 🤖 Machine Learning & Deep Learning
-- 🧠 Generative AI
-- 🔎 Retrieval-Augmented Generation (RAG)
-- 🕸️ Agentic AI
-- 👁️ Computer Vision
-- 📊 Data Science & Analytics
-- 💻 Full-Stack Development
-
-### 🎯 Areas of Interest
-
-<p>
-  <img src="https://img.shields.io/badge/Machine%20Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white">
-  <img src="https://img.shields.io/badge/Deep%20Learning-8E44AD?style=for-the-badge&logo=pytorch&logoColor=white">
-  <img src="https://img.shields.io/badge/Data%20Science-2E86DE?style=for-the-badge&logo=databricks&logoColor=white">
-  <img src="https://img.shields.io/badge/Generative%20AI-6C5CE7?style=for-the-badge&logo=openai&logoColor=white">
-  <img src="https://img.shields.io/badge/RAG-00A884?style=for-the-badge&logoColor=white">
-  <img src="https://img.shields.io/badge/Agentic%20AI-FF4081?style=for-the-badge&logoColor=white">
-  <img src="https://img.shields.io/badge/Computer%20Vision-009688?style=for-the-badge&logo=opencv&logoColor=white">
+<p align="center">
+  <strong>B.Tech CSE (Data Science) | MIT Academy of Engineering | 2028</strong>
 </p>
 
 ---
 
-# 💻 Technical Arsenal
+## 📌 About Me
 
+- 💡 Computer Science and Engineering (Data Science) student passionate about building intelligent applications and practical software solutions.
+- 🤖 Interested in Artificial Intelligence, Machine Learning, Deep Learning, Generative AI, and Agentic AI.
+- 🧠 Exploring Large Language Models, Retrieval-Augmented Generation (RAG), and multi-agent systems.
+- 💻 Building AI-powered applications, full-stack platforms, and computer vision solutions.
+- 👑 President of the Society for Data Science (S4DS) Student Chapter at MITAOE.
+- 🚀 Interested in research, hackathons, and solving real-world problems through technology.
 
-## 🔹 Core Languages
+---
 
-<p>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
+## 🛠️ Languages & Tools
+
+### 💻 Programming Languages
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,cpp,java,js,c" />
 </p>
 
-## 🔹 Frontend & Mobile Development
+### 🤖 AI, Machine Learning & Data Science
 
-<p>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
-  <img src="https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
-  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white">
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge&logoColor=white" />
 </p>
 
-## 🔹 Backend, Cloud & AI Infrastructure
+### 🎨 Frontend & Mobile Development
 
-<p>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white">
-  <img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white">
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,react,tailwind,bootstrap" />
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
 </p>
 
-## 🔹 Data Visualisation & Analytics
+### ⚙️ Backend Development & Frameworks
 
-<p>
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white">
-  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white">
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black">
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,flask,fastapi" />
+</p>
+
+### 🗄️ Databases
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,sqlite" />
+  <img src="https://img.shields.io/badge/Oracle_SQL-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
+</p>
+
+### 📊 Data Analytics & Visualization
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" />
+  <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" />
+</p>
+
+### ☁️ DevOps, Cloud & Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,linux" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
 </p>
 
 ---
 
-# 🏆 Featured Engineering Projects
+## 🚀 Featured Projects
 
-## 🏛️ Project Tadipaar
-### Government Sector / Compliance Technology
+### 🧠 1. RetinaAI – Agentic AI-Assisted Diabetic Retinopathy Screening
 
-An end-to-end digital monitoring platform designed for law enforcement and compliance workflows.
+**Artificial Intelligence | Computer Vision | Deep Learning | Agentic AI**
+
+An AI-assisted screening framework that analyzes retinal fundus images for Diabetic Retinopathy using a Vision Transformer and a coordinated four-agent workflow.
 
 **Key Features**
 
-- 📍 Background geolocation monitoring
-- 👤 Facial recognition based check-ins
-- 🔐 Secure authentication and data pipelines
-- 📊 Real-time monitoring and administrative dashboards
-- 🏛️ Designed around law-enforcement compliance requirements
+- 🖼️ Image Quality Agent – checks retinal image quality and exposure.
+- 🧠 DR Classification Agent – performs five-class classification using ViT-Tiny.
+- 📊 Confidence Agent – evaluates prediction probabilities, margins, and review requirements.
+- 🤖 Screening Report Agent – consolidates the results into screening reports.
+- 📄 Generates JSON and Markdown reports.
+- 🌐 Public Streamlit application for image upload, screening, and report download.
 
-<p align="left">
+**Tech Stack:** Python, PyTorch, Vision Transformer, timm, OpenCV, Streamlit, NumPy, Pandas.
+
+<p>
+  <a href="https://retinaai-harsh-holkar.streamlit.app/">
+    <img src="https://img.shields.io/badge/LIVE_DEMO-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Demo" />
+  </a>
+  <a href="https://github.com/hrholkar/Retina_AI">
+    <img src="https://img.shields.io/badge/GITHUB_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repository" />
+  </a>
+</p>
+
+> Educational and research prototype only. Not intended to replace professional medical diagnosis.
+
+---
+
+### 🏛️ 2. Project Tadipaar – Police Administration System
+
+**Full-Stack Development | Government Technology**
+
+A digital platform designed to support law-enforcement administration, monitoring, and compliance workflows.
+
+**Key Features**
+
+- 📍 Background geolocation monitoring.
+- 👤 Facial recognition-based check-ins.
+- 🔐 Authentication and secure data handling.
+- 📊 Administrative dashboards and monitoring.
+- 🗃️ Structured database management.
+
+**Tech Stack:** React, Vite, Node.js, Express.js, PostgreSQL, Neon DB.
+
+<p>
   <a href="https://tadipaar.vercel.app/">
-    <img src="https://img.shields.io/badge/PROJECT%20TADIPAAR-FFFFFF?style=for-the-badge&labelColor=FFFFFF&color=FFFFFF&logoColor=00008F" alt="Project Tadipaar">
+    <img src="https://img.shields.io/badge/LIVE_PROJECT-00008F?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Project" />
   </a>
 </p>
 
+---
 
+### 🐢 3. AI-Assisted Sea Turtle Conservation System
 
+**Artificial Intelligence | Computer Vision | Wildlife Conservation**
 
-
-
-
-
-
-## 🐢 AI-Assisted Turtle Conservation System
-### Computer Vision / Artificial Intelligence
-
-An AI-assisted non-invasive system designed to support turtle nest detection, turtle identification and safe conservation workflows.
+An AI-assisted conservation platform designed to support turtle identification, image similarity search, and non-invasive wildlife conservation workflows.
 
 **Key Features**
 
-- 🐢 AI-assisted turtle identification
-- 🔎 Image-based similarity search
-- 🧠 Deep-learning embeddings
-- 📷 Computer vision based analysis
-- 🗃️ Vector search for identification history
-- 🌊 Designed for wildlife conservation applications
+- 🐢 AI-assisted turtle identification.
+- 🔎 Image-based similarity search.
+- 🧠 Deep-learning embeddings for image representation.
+- 🗃️ FAISS-based vector similarity search.
+- 📱 React Native mobile application.
+- ⚙️ Separate Python AI microservice.
 
-> The project currently uses an Expo development setup, so no expired public demo link is included.
+**Tech Stack:** React Native Expo, Node.js, Express.js, MongoDB, Python, FastAPI, FAISS, Computer Vision.
 
----
-
-
-
-# 🎯 Currently Exploring
-
-- 🧠 Advanced Deep Learning
-- 🤖 Generative AI & LLM Applications
-- 🔎 Retrieval-Augmented Generation
-- 🕸️ Agentic AI Systems
-- 📊 Advanced Data Science
-- 👁️ Computer Vision
-- 🚀 Research-oriented AI Projects
+> Developed as part of technical project and internship work at Pixaflip Technologies.
 
 ---
 
-# 🏆 Leadership & Activities
+## 🏆 Achievements & Leadership
 
-### 👑 President — Society for Data Science (S4DS), MITAOE
-
-Leading student initiatives focused on **Data Science, Artificial Intelligence, technical learning and collaborative projects**.
-
-### 🚀 Hackathons & Innovation
-
-Building solutions for real-world problem statements through **hackathons, technical projects and research-oriented work**.
+- 🥈 **Datathon 2025** – Runner-up.
+- 🚀 **Smart India Hackathon 2026** – Internal round cleared.
+- 🛰️ **ISRO Bharatiya Antariksh Hackathon 2026** – Participation.
+- 🏅 **Aavishkar 2026** – Zonal-level participation.
+- 🧠 **NVIDIA Deep Learning Institute** – Fundamentals of Deep Learning certification.
+- 👑 **President – Society for Data Science (S4DS), MITAOE** – Leading student initiatives and technical activities.
 
 ---
 
-# 📫 Connect With Me
+## 🎯 Currently Exploring
+
+- 🧠 Advanced Deep Learning and Computer Vision.
+- 🤖 Generative AI and Large Language Models.
+- 🔎 Retrieval-Augmented Generation (RAG).
+- 🕸️ Agentic AI and Multi-Agent Systems.
+- 📊 Advanced Data Science and Analytics.
+- 🚀 AI research, model evaluation, and deployment.
+
+---
+
+## 🔗 Connect With Me
 
 <p align="center">
   <a href="https://github.com/hrholkar">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="mailto:hrholkar@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
 <p align="center">
-  <strong>Turning Data into Decisions 🚀</strong>
+  <strong>Turning Data into Decisions. Building Intelligence into Solutions. 🚀</strong>
 </p>
